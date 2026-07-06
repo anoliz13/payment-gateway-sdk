@@ -1,0 +1,26 @@
+## .NET
+bin/
+obj/
+*.nupkg
+*.snupkg
+*.user
+*.suo
+*.sln.docstates
+.vs/
+
+## IDE
+.idea/
+*.swp
+*~
+
+## Build
+packages/
+nupkg/
+TestResults/
+
+## OS
+.DS_Store
+Thumbs.db
+
+## Prompt specs
+payment.md
